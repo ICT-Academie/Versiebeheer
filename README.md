@@ -1,60 +1,36 @@
-# Week 20 - Versiebeheer
+# Commit messages – Kassa
 
-## Opdracht: Portfolio
+## Voorbereiding
 
-Maak individueel een eenvoudige portfolio website. Het gaat deze les vooral om het werken met Git en GitHub, niet om de vormgeving van je website.
+1. Kopieer de map `Kassa` naar je eigen repository.
+2. Open het C#-project en start de applicatie.
+3. Commit en push de originele code naar `main`.
+4. Maak de branch `feature/refactoring` aan.
 
-## 1. Repository
+## Refactoring
 
-- Maak een public repository aan op GitHub met de naam `Versiebeheer-Portfolio` en voeg een `README.md` toe.
-- Clone de repository naar je laptop.
-- Maak een `index.html` met als hoofdtitel `Welkom op mijn website`.
-- Commit en push naar `main`.
+Voer de opdrachten in volgorde uit. Test na iedere opdracht de applicatie en maak een aparte commit voordat je verdergaat. De werking mag niet veranderen.
 
-## 2. Branch en pull request
+1. Geef alle variabelen duidelijke namen.
+2. Maak een methode voor het berekenen van het subtotaal.
+3. Maak een methode voor het berekenen van de korting.
+4. Maak een methode voor het berekenen van de btw.
+5. Maak een methode voor het berekenen van het te betalen bedrag.
+6. Verplaats het tonen van de kassabon naar een aparte methode.
+7. Vervang de vaste kortingsgrenzen, kortingspercentages en het btw-percentage door constanten.
 
-- Maak vanuit `main` een branch aan: `feature/about-me`.
-- Voeg een stukje tekst over jezelf toe aan de website. Je mag ook fictieve gegevens gebruiken.
-- Commit en push je wijzigingen.
-- Maak op GitHub een pull request aan naar `main`. Geef deze een titel en beschrijf kort wat je hebt aangepast.
-- Merge de pull request en haal de wijzigingen lokaal op.
+Bedenk zelf de namen, parameters en returntypes van de methodes.
 
-## 3. Lokaal mergen
+Push je branch en merge deze naar `main`. Behoud de afzonderlijke commits.
 
-- Maak vanuit `main` een nieuwe branch aan: `feature/skills`.
-- Voeg minimaal drie programmeertalen of technische vaardigheden toe aan je website.
-- Commit en push je wijzigingen.
-- Ga terug naar `main` en merge de branch lokaal.
-- Push het resultaat naar GitHub.
+## Bugfix
 
-## 4. Merge conflict
+8. Maak vanuit de bijgewerkte `main` de branch `fix/input-validation` aan. Zorg dat de applicatie niet crasht bij ongeldige invoer en geen negatieve prijzen of aantallen accepteert. Test, commit, push en merge naar `main`.
 
-- Maak vanuit `main` een branch aan: `feature/title`.
-- Verander de hoofdtitel naar `Mijn portfolio` en commit je wijziging.
-- Ga terug naar `main` en verander dezelfde regel naar `Software Developer Portfolio`. Commit ook deze wijziging.
-- Merge `feature/title` met `main`.
-- Maak een screenshot van de merge conflict melding.
-- Los het conflict op, rond de merge af en push naar GitHub.
+## Commit messages
 
-## 5. GitHub Pages
-
-Publiceer je website via GitHub Pages vanuit de `main` branch (`/root`). Controleer of je website werkt en zet de link in je `README.md`. Commit en push deze wijziging.
+Schrijf na iedere opdracht een concrete Engelse commit message. Gebruik `refactor: ...` voor opdracht 1 t/m 7 en `fix: ...` voor opdracht 8. Bedenk zelf de beschrijvingen.
 
 ## Inleveren
 
-Mail de volgende onderdelen naar ytopal@novacollege.nl:
-
-- Link naar je repository
-- Link naar je gemergede pull request
-- Screenshot van het merge conflict
-- Link naar je website
-
-Vermeld je naam en klas in de mail.
-
-Onderwerp: Week 20 - Versiebeheer - Voornaam Achternaam
-
-## Git history
-
-Gebruik onderstaande afbeelding als schematisch overzicht van de branches en merges. Bij een fast-forward merge kan je Git-history er anders uitzien.
-
-![Git history](git-history.png)
+Controleer je commits met `git log --oneline --graph --all`. Push `main` naar GitHub en stuur de repositorylink naar ytopal@novacollege.nl.
